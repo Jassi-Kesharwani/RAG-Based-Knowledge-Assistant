@@ -1,0 +1,18 @@
+# API keys
+.env
+.env.*
+
+# Virtual environment
+ragvenv
+myenv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Uploaded documents
+docs_files/
+
+# IDE settings
+.vscode/
